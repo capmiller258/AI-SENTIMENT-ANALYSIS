@@ -1,0 +1,20 @@
+# Ignore Python virtual environment folders
+venv/
+.venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore model and vectorizer files
+*.joblib
+
+# Ignore Streamlit and other log files
+*.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
