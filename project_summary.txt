@@ -1,0 +1,26 @@
+IMDB Sentiment Analysis Project - Summary
+
+This project uses the IMDB movie reviews dataset to classify reviews as positive or negative.
+ Two machine learning models are trained: Naive Bayes and Logistic Regression. The text data is preprocessed and vectorized using CountVectorizer, 
+ then split into training and test sets. 
+ Both models are evaluated for accuracy.
+
+A Streamlit web app is provided,
+ allowing users to input their own movie review and 
+ instantly see predictions from both models. T
+ he app loads the trained models and vectorizer,
+  processes the input, and displays whether each model
+   predicts the review as positive or negative.
+
+Key Steps:
+- Data loading and preprocessing (label encoding, train-test split)
+- Text vectorization (CountVectorizer)
+- Model training (Naive Bayes, Logistic Regression)
+- Model evaluation (accuracy)
+- Saving models and vectorizer (joblib)
+- Streamlit app for interactive predictions
+
+This project demonstrates basic NLP preprocessing, model comparison, 
+and web deployment for sentiment analysis.
+
+
